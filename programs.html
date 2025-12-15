@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programmes | City Institute of Higher Learning | Institut Supérieur de la Ville | 课程项目 | Programas</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Floating Language Toggle -->
+    <div class="floating-language-toggle" id="floatingLangToggle">
+        <div class="lang-toggle-float">
+            <button class="lang-btn-float active" data-lang="en">EN</button>
+            <button class="lang-btn-float" data-lang="fr">FR</button>
+            <button class="lang-btn-float" data-lang="zh">中文</button>
+            <button class="lang-btn-float" data-lang="es">ES</button>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="logo.png" alt="City Institute of Higher Learning Logo" class="logo-img">
+                </a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" data-en="Home" data-fr="Accueil" data-zh="首页" data-es="Inicio">Home</a></li>
+                    <li><a href="about.html" data-en="About" data-fr="À propos" data-zh="关于我们" data-es="Acerca de">About</a></li>
+                    <li><a href="programmes.html" class="active" data-en="Programmes" data-fr="Programmes" data-zh="课程项目" data-es="Programas">Programmes</a></li>
+                    <li><a href="research.html" data-en="Research" data-fr="Recherche" data-zh="研究" data-es="Investigación">Research</a></li>
+                    <li><a href="contact.html" data-en="Contact" data-fr="Contact" data-zh="联系我们" data-es="Contacto">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Banner Section with 5 Slides for Programmes Page -->
+    <section class="hero-banner">
+        <div class="banner-container">
+            <div class="banner-slides">
+                <!-- Slide 1: Programmes Overview -->
+                <div class="banner-slide active">
+                    <div class="slide-content">
+                        <div class="slide-badge" data-en="Academic Excellence" data-fr="Excellence Académique" data-zh="学术卓越" data-es="Excelencia Académica">Academic Excellence</div>
+                        <h2 data-en="Discover Our Programmes" data-fr="Découvrez Nos Programmes" data-zh="探索我们的课程" data-es="Descubra Nuestros Programas">Discover Our Programmes</h2>
+                        <p data-en="Explore our diverse range of academic programmes designed to equip you with the knowledge and skills needed for success in today's dynamic world. We offer both long-form and short-form programmes across multiple disciplines."
+                           data-fr="Explorez notre gamme diversifiée de programmes académiques conçus pour vous doter des connaissances et des compétences nécessaires à la réussite dans le monde dynamique d'aujourd'hui. Nous proposons des programmes longs et courts dans plusieurs disciplines."
+                           data-zh="探索我们多样化的学术课程，旨在为您配备在当今动态世界中取得成功所需的知识和技能。我们在多个学科提供长期和短期课程。"
+                           data-es="Explore nuestra diversa gama de programas académicos diseñados para equiparlo con el conocimiento y las habilidades necesarias para el éxito en el mundo dinámico de hoy. Ofrecemos programas de formato largo y corto en múltiples disciplinas.">
+                           Explore our diverse range of academic programmes designed to equip you with the knowledge and skills needed for success.
+                        </p>
+                        <div class="slide-btns">
+                            <a href="#programmes-filters" class="btn-primary" data-en="Browse Programmes" data-fr="Parcourir les Programmes" data-zh="浏览课程" data-es="Explorar Programas">Browse Programmes</a>
+                            <a href="contact.html" class="btn-secondary" data-en="Contact Admissions" data-fr="Contacter les Admissions" data-zh="联系招生处" data-es="Contactar Admisiones">Contact Admissions</a>
+                        </div>
+                    </div>
+                    <div class="slide-image">
+                        <img src="images/programmes-hero.jpg" alt="Students studying together in modern classroom" class="banner-image">
+                    </div>
+                </div>
+                
+                <!-- Slide 2: Social Sciences -->
+                <div class="banner-slide">
+                    <div class="slide-content">
+                        <div class="slide-badge" data-en="School of Social Sciences" data-fr="École des Sciences Sociales" data-zh="社会科学学院" data-es="Escuela de Ciencias Sociales">School of Social Sciences</div>
+                        <h2 data-en="Advance Your Research Skills" data-fr="Développez Vos Compétences en Recherche" data-zh="提升您的研究技能" data-es="Desarrolle sus Habilidades de Investigación">Advance Your Research Skills</h2>
+                        <p data-en="Develop expertise in social sciences, alternative dispute resolution, and research methodologies. Our programmes combine theoretical knowledge with practical application to prepare you for impactful careers."
+                           data-fr="Développez une expertise en sciences sociales, résolution alternative des conflits et méthodologies de recherche. Nos programmes combinent connaissances théoriques et application pratique pour vous préparer à des carrières impactantes."
+                           data-zh="发展社会科学、替代性争议解决和研究方法学方面的专业知识。我们的课程结合理论知识与实际应用，为您从事有影响力的职业做好准备。"
+                           data-es="Desarrolle experiencia en ciencias sociales, resolución alternativa de conflictos y metodologías de investigación. Nuestros programas combinan conocimiento teórico con aplicación práctica para prepararlo para carreras impactantes.">
+                           Develop expertise in social sciences, alternative dispute resolution, and research methodologies.
+                        </p>
+                        <div class="slide-btns">
+                            <a href="#social-sciences" class="btn-primary" data-en="Social Sciences Programmes" data-fr="Programmes en Sciences Sociales" data-zh="社会科学课程" data-es="Programas de Ciencias Sociales">Social Sciences Programmes</a>
+                            <a href="program-details.html?program=post-doc" class="btn-secondary" data-en="Post Doctoral Experience" data-fr="Expérience Post-Doctorale" data-zh="博士后经验" data-es="Experiencia Postdoctoral">Post Doctoral Experience</a>
+                        </div>
+                    </div>
+                    <div class="slide-image">
+                        <img src="images/adr-executive.jpg" alt="Social Sciences Research and Education" class="banner-image">
+                    </div>
+                </div>
+                
+                <!-- Slide 3: Education School -->
+                <div class="banner-slide">
+                    <div class="slide-content">
+                        <div class="slide-badge" data-en="School of Education" data-fr="École d'Éducation" data-zh="教育学院" data-es="Escuela de Educación">School of Education</div>
+                        <h2 data-en="Develop Educators & Communicators" data-fr="Développer des Éducateurs & Communicateurs" data-zh="培养教育者与传播者" data-es="Desarrollar Educadores y Comunicadores">Develop Educators & Communicators</h2>
+                        <p data-en="Transform language skills into career assets and prepare to teach in various educational settings. Our education programmes focus on practical teaching skills and international communication."
+                           data-fr="Transformez vos compétences linguistiques en atouts de carrière et préparez-vous à enseigner dans divers contextes éducatifs. Nos programmes d'éducation se concentrent sur les compétences pédagogiques pratiques et la communication internationale."
+                           data-zh="将语言技能转化为职业资产，为在各种教育环境中教学做好准备。我们的教育课程专注于实践教学技能和国际传播。"
+                           data-es="Transforme sus habilidades lingüísticas en activos profesionales y prepárese para enseñar en diversos entornos educativos. Nuestros programas de educación se centran en habilidades docentes prácticas y comunicación internacional.">
+                           Transform language skills into career assets and prepare to teach in various educational settings.
+                        </p>
+                        <div class="slide-btns">
+                            <a href="#education" class="btn-primary" data-en="Education Programmes" data-fr="Programmes d'Éducation" data-zh="教育课程" data-es="Programas de Educación">Education Programmes</a>
+                            <a href="program-details.html?program=languages-diploma" class="btn-secondary" data-en="Language Diplomas" data-fr="Diplômes de Langues" data-zh="语言文凭" data-es="Diplomas de Idiomas">Language Diplomas</a>
+                        </div>
+                    </div>
+                    <div class="slide-image">
+                        <img src="images/languages-diploma.jpg" alt="Language Learning and Education" class="banner-image">
+                    </div>
+                </div>
+                
+                <!-- Slide 4: Business School -->
+                <div class="banner-slide">
+                    <div class="slide-content">
+                        <div class="slide-badge" data-en="City Business School" data-fr="École de Commerce City" data-zh="城市商学院" data-es="Escuela de Negocios City">City Business School</div>
+                        <h2 data-en="Business Leadership Development" data-fr="Développement du Leadership Commercial" data-zh="商业领导力发展" data-es="Desarrollo del Liderazgo Empresarial">Business Leadership Development</h2>
+                        <p data-en="Develop executive expertise in modern managerial practice with specializations in Marketing, HR, Logistics, or Supply Chain Management. Our business programmes focus on global business management."
+                           data-fr="Développez une expertise exécutive dans la pratique managériale moderne avec des spécialisations en Marketing, RH, Logistique ou Gestion de la Chaîne d'Approvisionnement. Nos programmes commerciaux se concentrent sur la gestion des affaires internationales."
+                           data-zh="在现代管理实践中培养行政专业知识，专攻市场营销、人力资源、物流或供应链管理。我们的商业课程专注于全球商业管理。"
+                           data-es="Desarrolle experiencia ejecutiva en la práctica gerencial moderna con especializaciones en Marketing, RRHH, Logística o Gestión de la Cadena de Suministro. Nuestros programas comerciales se centran en la gestión empresarial global.">
+                           Develop executive expertise in modern managerial practice with business specializations.
+                        </p>
+                        <div class="slide-btns">
+                            <a href="#business" class="btn-primary" data-en="Business Programmes" data-fr="Programmes Commerciaux" data-zh="商业课程" data-es="Programas de Negocios">Business Programmes</a>
+                            <a href="program-details.html?program=executive-management" class="btn-secondary" data-en="Executive Diploma" data-fr="Diplôme Exécutif" data-zh="行政文凭" data-es="Diploma Ejecutivo">Executive Diploma</a>
+                        </div>
+                    </div>
+                    <div class="slide-image">
+                        <img src="images/executive-management.jpg" alt="Business Education and Leadership" class="banner-image">
+                    </div>
+                </div>
+                
+                <!-- Slide 5: Research Focus -->
+                <div class="banner-slide">
+                    <div class="slide-content">
+                        <div class="slide-badge" data-en="Research Excellence" data-fr="Excellence en Recherche" data-zh="研究卓越" data-es="Excelencia en Investigación">Research Excellence</div>
+                        <h2 data-en="Research-Focused Learning" data-fr="Apprentissage Axé sur la Recherche" data-zh="研究型学习" data-es="Aprendizaje Centrado en Investigación">Research-Focused Learning</h2>
+                        <p data-en="Put your research into practice as a visiting scholar. Work with our research team to develop your thesis into publishable papers or pursue new research topics in social sciences."
+                           data-fr="Mettez votre recherche en pratique en tant que chercheur invité. Travaillez avec notre équipe de recherche pour développer votre thèse en articles publiables ou poursuivez de nouveaux sujets de recherche en sciences sociales."
+                           data-zh="作为访问学者将您的研究付诸实践。与我们的研究团队合作，将您的论文发展成为可发表的论文，或追求社会科学领域的新研究课题。"
+                           data-es="Ponga su investigación en práctica como investigador visitante. Trabaje con nuestro equipo de investigación para desarrollar su tesis en artículos publicables o persiga nuevos temas de investigación en ciencias sociales.">
+                           Put your research into practice as a visiting scholar with our research team.
+                        </p>
+                        <div class="slide-btns">
+                            <a href="#social-sciences" class="btn-primary" data-en="Research Programmes" data-fr="Programmes de Recherche" data-zh="研究课程" data-es="Programas de Investigación">Research Programmes</a>
+                            <a href="program-details.html?program=research-skills" class="btn-secondary" data-en="Research Skills Diploma" data-fr="Diplôme en Compétences de Recherche" data-zh="研究技能文凭" data-es="Diploma en Habilidades de Investigación">Research Skills Diploma</a>
+                        </div>
+                    </div>
+                    <div class="slide-image">
+                        <img src="images/research-skills.jpg" alt="Research and Academic Study" class="banner-image">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Banner Navigation Dots -->
+            <div class="banner-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+                <span class="dot" data-slide="3"></span>
+                <span class="dot" data-slide="4"></span>
+            </div>
+            
+            <!-- Banner Navigation Arrows -->
+            <button class="banner-arrow banner-prev">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="banner-arrow banner-next">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Programmes Filters Section -->
+    <section class="programs-section" id="programmes-filters">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-en="Browse Our Programmes" data-fr="Parcourir Nos Programmes" data-zh="浏览我们的课程" data-es="Explorar Nuestros Programas">Browse Our Programmes</h2>
+                <div class="section-subtitle">
+                    <p data-en="Filter by category or school to find the perfect programme for your academic and career goals"
+                       data-fr="Filtrez par catégorie ou école pour trouver le programme parfait pour vos objectifs académiques et professionnels"
+                       data-zh="按类别或学院筛选，找到最适合您学术和职业目标的课程"
+                       data-es="Filtre por categoría o escuela para encontrar el programa perfecto para sus objetivos académicos y profesionales">
+                       Filter by category or school to find the perfect programme for you
+                    </p>
+                </div>
+            </div>
+            
+            <div class="program-filters">
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-filter="all" data-en="All Programmes" data-fr="Tous les Programmes" data-zh="所有课程" data-es="Todos los Programas">All Programmes</button>
+                    <button class="filter-tab" data-filter="social" data-en="Social Sciences & Research" data-fr="Sciences Sociales & Recherche" data-zh="社会科学与研究" data-es="Ciencias Sociales e Investigación">Social Sciences & Research</button>
+                    <button class="filter-tab" data-filter="education" data-en="Education & Communication" data-fr="Éducation & Communication" data-zh="教育与传播" data-es="Educación y Comunicación">Education & Communication</button>
+                    <button class="filter-tab" data-filter="business" data-en="Business School" data-fr="École de Commerce" data-zh="商学院" data-es="Escuela de Negocios">Business School</button>
+                    <button class="filter-tab" data-filter="long" data-en="Long Form Programmes" data-fr="Programmes Longs" data-zh="长期课程" data-es="Programas de Formato Largo">Long Form Programmes</button>
+                    <button class="filter-tab" data-filter="short" data-en="Short Form Programmes" data-fr="Programmes Courts" data-zh="短期课程" data-es="Programas de Formato Corto">Short Form Programmes</button>
+                </div>
+                
+                <div class="school-filter">
+                    <button class="school-btn active" data-school="all" data-en="All Schools" data-fr="Toutes les Écoles" data-zh="所有学院" data-es="Todas las Escuelas">All Schools</button>
+                    <button class="school-btn" data-school="social-sciences" data-en="School of Social Sciences" data-fr="École des Sciences Sociales" data-zh="社会科学学院" data-es="Escuela de Ciencias Sociales">School of Social Sciences</button>
+                    <button class="school-btn" data-school="education" data-en="School of Education" data-fr="École d'Éducation" data-zh="教育学院" data-es="Escuela de Educación">School of Education</button>
+                    <button class="school-btn" data-school="business" data-en="City Business School" data-fr="École de Commerce City" data-zh="城市商学院" data-es="Escuela de Negocios City">City Business School</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rest of the programmes page content remains exactly as before... -->
+    <!-- Social Sciences School -->
+    <section class="programs-section">
+        <div class="container">
+            <div class="section-title" id="social-sciences">
+                <h2 data-en="School of Social Sciences and Research" data-fr="École des Sciences Sociales et de la Recherche" data-zh="社会科学与研究学院" data-es="Escuela de Ciencias Sociales e Investigación">School of Social Sciences and Research</h2>
+                <p class="section-subtitle" data-en="Advancing knowledge through research and practical application" data-fr="Faire progresser les connaissances par la recherche et l'application pratique" data-zh="通过研究和实际应用推进知识" data-es="Avanzando en el conocimiento a través de la investigación y la aplicación práctica">Advancing knowledge through research and practical application</p>
+            </div>
+
+            <div class="programs-grid">
+                <!-- Programme 1 -->
+                <div class="program-card" data-filter="social long" data-school="social-sciences">
+                    <div class="program-header">
+                        <h3 data-en="Executive Diploma in Alternative Dispute Resolution" data-fr="Diplôme Exécutif en Résolution Alternative des Conflits" data-zh="替代性争议解决行政文凭" data-es="Diploma Ejecutivo en Resolución Alternativa de Conflictos">Executive Diploma in Alternative Dispute Resolution</h3>
+                    </div>
+                    <div class="program-body">
+                        <div class="program-meta">
+                            <span class="program-duration"><i class="far fa-clock"></i> <span data-en="1 Year" data-fr="1 An" data-zh="1年" data-es="1 Año">1 Year</span></span>
+                            <span class="program-type"><i class="fas fa-graduation-cap"></i> <span data-en="Diploma" data-fr="Diplôme" data-zh="文凭" data-es="Diploma">Diploma</span></span>
+                        </div>
+                        <div class="program-description">
+                            <p data-en="A comprehensive one-year programme designed to equip participants with in-depth knowledge, practical skills, and a strong theoretical foundation in various methods of resolving disputes outside traditional litigation."
+                               data-fr="Un programme complet d'un an conçu pour doter les participants de connaissances approfondies, de compétences pratiques et d'une solide base théorique dans diverses méthodes de résolution des conflits en dehors des procédures judiciaires traditionnelles."
+                               data-zh="为期一年的综合课程，旨在使参与者掌握传统诉讼之外的各种争议解决方法，具备深入的知识、实践技能和坚实的理论基础。"
+                               data-es="Un programa integral de un año diseñado para equipar a los participantes con conocimientos profundos, habilidades prácticas y una base teórica sólida en varios métodos de resolución de disputas fuera del litigio tradicional.">
+                               A comprehensive one-year programme designed to equip participants with in-depth knowledge, practical skills, and a strong theoretical foundation in various methods of resolving disputes outside traditional litigation.
+                            </p>
+                        </div>
+                        <div class="program-details">
+                            <div class="detail-row">
+                                <span class="detail-label" data-en="Format" data-fr="Format" data-zh="形式" data-es="Formato">Format</span>
+                                <span class="detail-value" data-en="On-campus/Virtual" data-fr="Sur campus/Virtuel" data-zh="校园/虚拟" data-es="En campus/Virtual">On-campus/Virtual</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label" data-en="Language" data-fr="Langue" data-zh="语言" data-es="Idioma">Language</span>
+                                <span class="detail-value" data-en="English, French" data-fr="Anglais, Français" data-zh="英语、法语" data-es="Inglés, Francés">English, French</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="program-footer">
+                        <div class="program-actions">
+                            <a href="program-details.html?program=adr-executive" class="btn-primary" data-en="Learn More" data-fr="En Savoir Plus" data-zh="了解更多" data-es="Saber Más">Learn More</a>
+                            <a href="contact.html#apply-form" class="btn-secondary" data-en="Apply Now" data-fr="Postuler" data-zh="立即申请" data-es="Aplicar Ahora">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programme 2 -->
+                <div class="program-card" data-filter="social long" data-school="social-sciences">
+                    <div class="program-header">
+                        <h3 data-en="Higher Learning Diploma in Alternative Dispute Resolution" data-fr="Diplôme d'Études Supérieures en Résolution Alternative des Conflits" data-zh="替代性争议解决高等教育文凭" data-es="Diploma de Educación Superior en Resolución Alternativa de Conflictos">Higher Learning Diploma in Alternative Dispute Resolution</h3>
+                    </div>
+                    <div class="program-body">
+                        <div class="program-meta">
+                            <span class="program-duration"><i class="far fa-clock"></i> <span data-en="1 Year" data-fr="1 An" data-zh="1年" data-es="1 Año">1 Year</span></span>
+                            <span class="program-type"><i class="fas fa-graduation-cap"></i> <span data-en="Advanced Diploma" data-fr="Diplôme Avancé" data-zh="高级文凭" data-es="Diploma Avanzado">Advanced Diploma</span></span>
+                        </div>
+                        <div class="program-description">
+                            <p data-en="An advanced programme with research component for those seeking comprehensive knowledge in dispute resolution methods with a focus on mediation, arbitration, negotiation, and conciliation."
+                               data-fr="Un programme avancé avec composante de recherche pour ceux qui cherchent une connaissance complète des méthodes de résolution des conflits avec un accent sur la médiation, l'arbitrage, la négociation et la conciliation."
+                               data-zh="面向寻求全面了解争议解决方法，专注于调解、仲裁、谈判和调解的研究组成部分的高级课程。"
+                               data-es="Un programa avanzado con componente de investigación para aquellos que buscan un conocimiento integral en métodos de resolución de disputas con un enfoque en mediación, arbitraje, negociación y conciliación.">
+                               An advanced programme with research component for those seeking comprehensive knowledge in dispute resolution methods with a focus on mediation, arbitration, negotiation, and conciliation.
+                            </p>
+                        </div>
+                        <div class="program-details">
+                            <div class="detail-row">
+                                <span class="detail-label" data-en="Format" data-fr="Format" data-zh="形式" data-es="Formato">Format</span>
+                                <span class="detail-value" data-en="On-campus/Virtual" data-fr="Sur campus/Virtuel" data-zh="校园/虚拟" data-es="En campus/Virtual">On-campus/Virtual</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label" data-en="Language" data-fr="Langue" data-zh="语言" data-es="Idioma">Language</span>
+                                <span class="detail-value" data-en="English, French" data-fr="Anglais, Français" data-zh="英语、法语" data-es="Inglés, Francés">English, French</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="program-footer">
+                        <div class="program-actions">
+                            <a href="program-details.html?program=adr-hld" class="btn-primary" data-en="Learn More" data-fr="En Savoir Plus" data-zh="了解更多" data-es="Saber Más">Learn More</a>
+                            <a href="contact.html#apply-form" class="btn-secondary" data-en="Apply Now" data-fr="Postuler" data-zh="立即申请" data-es="Aplicar Ahora">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programme 3 - Post Doctoral Experience -->
+                <div class="program-card" data-filter="social research" data-school="social-sciences">
+                    <div class="program-header">
+                        <h3 data-en="Post Doctoral Experience" data-fr="Expérience Post-Doctorale" data-zh="博士后经验" data-es="Experiencia Postdoctoral">Post Doctoral Experience</h3>
+                    </div>
+                    <div class="program-body">
+                        <div class="program-meta">
+                            <span class="program-duration"><i class="far fa-clock"></i> <span data-en="3-12 Months" data-fr="3-12 Mois" data-zh="3-12个月" data-es="3-12 Meses">3-12 Months</span></span>
+                            <span class="program-type"><i class="fas fa-flask"></i> <span data-en="Research" data-fr="Recherche" data-zh="研究" data-es="Investigación">Research</span></span>
+                        </div>
+                        <div class="program-description">
+                            <p data-en="Put your research into practice as a visiting scholar. Work with our research team to develop your thesis into publishable papers or pursue new research topics."
+                               data-fr="Mettez votre recherche en pratique en tant que chercheur invité. Travaillez avec notre équipe de recherche pour développer votre thèse en articles publiables ou poursuivez de nouveaux sujets de recherche."
+                               data-zh="作为访问学者将您的研究付诸实践。与我们的研究团队合作，将您的论文发展成为可发表的论文，或追求新的研究课题。"
+                               data-es="Ponga su investigación en práctica como investigador visitante. Trabaje con nuestro equipo de investigación para desarrollar su tesis en artículos publicables o persiga nuevos temas de investigación.">
+                               Put your research into practice as a visiting scholar. Work with our research team to develop your thesis into publishable papers or pursue new research topics.
+                            </p>
+                        </div>
+                        <div class="program-details">
+                            <div class="detail-row">
+                                <span class="detail-label" data-en="Format" data-fr="Format" data-zh="形式" data-es="Formato">Format</span>
+                                <span class="detail-value" data-en="On-campus" data-fr="Sur campus" data-zh="校园" data-es="En campus">On-campus</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label" data-en="Research Focus" data-fr="Focus Recherche" data-zh="研究重点" data-es="Enfoque de Investigación">Research Focus</span>
+                                <span class="detail-value" data-en="Social Sciences" data-fr="Sciences Sociales" data-zh="社会科学" data-es="Ciencias Sociales">Social Sciences</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="program-footer">
+                        <div class="program-actions">
+                            <a href="program-details.html?program=post-doc" class="btn-primary" data-en="Learn More" data-fr="En Savoir Plus" data-zh="了解更多" data-es="Saber Más">Learn More</a>
+                            <a href="contact.html" class="btn-secondary" data-en="Inquire" data-fr="Renseignements" data-zh="咨询" data-es="Consultar">Inquire</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programme 4 - HLD in Research Skills -->
+                <div class="program-card" data-filter="social long" data-school="social-sciences">
+                    <div class="program-header">
+                        <h3 data-en="Higher Learning Diploma in Research Skills" data-fr="Diplôme d'Études Supérieures en Compétences de Recherche" data-zh="研究技能高等教育文凭" data-es="Diploma de Educación Superior en Habilidades de Investigación">Higher Learning Diploma in Research Skills</h3>
+                    </div>
+                    <div class="program-body">
+                        <div class="program-meta">
+                            <span class="program-duration"><i class="far fa-clock"></i> <span data-en="1 Year" data-fr="1 An" data-zh="1年" data-es="1 Año">1 Year</span></span>
+                            <span class="program-type"><i class="fas fa-graduation-cap"></i> <span data-en="Advanced Diploma" data-fr="Diplôme Avancé" data-zh="高级文凭" data-es="Diploma Avanzado">Advanced Diploma</span></span>
+                        </div>
+                        <div class="program-description">
+                            <p data-en="For those who wish to work as social researchers and consultants. Advanced understanding of quantitative and qualitative research methodologies."
+                               data-fr="Pour ceux qui souhaitent travailler comme chercheurs sociaux et consultants. Compréhension avancée des méthodologies de recherche quantitative et qualitative."
+                               data-zh="面向希望担任社会研究者和顾问的人员。深入了解定量和定性研究方法论。"
+                               data-es="Para aquellos que deseen trabajar como investigadores sociales y consultores. Comprensión avanzada de metodologías de investigación cuantitativa y cualitativa.">
+                               For those who wish to work as social researchers and consultants. Advanced understanding of quantitative and qualitative research methodologies.
+                            </p>
+                        </div>
+                        <div class="program-details">
+                            <div class="detail-row">
+                                <span class="detail-label" data-en="Format" data-fr="Format" data-zh="形式" data-es="Formato">Format</span>
+                                <span class="detail-value" data-en="On-campus/Virtual" data-fr="Sur campus/Virtuel" data-zh="校园/虚拟" data-es="En campus/Virtual">On-campus/Virtual</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label" data-en="Focus" data-fr="Focus" data-zh="重点" data-es="Enfoque">Focus</span>
+                                <span class="detail-value" data-en="Research Methods" data-fr="Méthodes de Recherche" data-zh="研究方法" data-es="Métodos de Investigación">Research Methods</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="program-footer">
+                        <div class="program-actions">
+                            <a href="program-details.html?program=research-skills" class="btn-primary" data-en="Learn More" data-fr="En Savoir Plus" data-zh="了解更多" data-es="Saber Más">Learn More</a>
+                            <a href="contact.html#apply-form" class="btn-secondary" data-en="Apply Now" data-fr="Postuler" data-zh="立即申请" data-es="Aplicar Ahora">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education School -->
+    <section class="programs-section" style="background: var(--light-gray);">
+        <div class="container">
+            <div class="section-title" id="education">
+                <h2 data-en="School of Education and International Communication" data-fr="École d'Éducation et de Communication Internationale" data-zh="教育与国际传播学院" data-es="Escuela de Educación y Comunicación Internacional">School of Education and International Communication</h2>
+                <p class="section-subtitle" data-en="Developing educators and communicators for a globalized world" data-fr="Former des éducateurs et communicateurs pour un monde globalisé" data-zh="为全球化世界培养教育者和传播者" data-es="Desarrollando educadores y comunicadores para un mundo globalizado">Developing educators and communicators for a globalized world</p>
+            </div>
+
+            <div class="programs-grid">
+                <!-- Programme 5 - Advanced Diploma in Languages -->
+                <div class="program-card" data-filter="education long" data-school="education">
+                    <div class="program-header">
+                        <h3 data-en="Advanced Diploma in Languages for International Communication" data-fr="Diplôme Avancé en Langues pour la Communication Internationale" data-zh="国际传播语言高级文凭" data-es="Diploma Avanzado en Idiomas para la Comunicación Internacional">Advanced Diploma in Languages for International Communication</h3>
+                    </div>
+                    <div class="program-body">
+                        <div class="program-meta">
+                            <span class="program-duration"><i class="far fa-clock"></i> <span data-en="1 Year" data-fr="1 An" data-zh="1年" data-es="1 Año">1 Year</span></span>
+                            <span class="program-type"><i class="fas fa-graduation-cap"></i> <span data-en="Advanced Diploma" data-fr="Diplôme Avancé" data-zh="高级文凭" data-es="Diploma Avanzado">Advanced Diploma</span></span>
+                        </div>
+                        <div class="program-description">
+                            <p data-en="Convert your language skills into employability assets. Available in English, French, Spanish, Arabic, and Chinese Mandarin."
+                               data-fr="Transformez vos compétences linguistiques en atouts pour l'emploi. Disponible en anglais, français, espagnol, arabe et chinois mandarin."
+                               data-zh="将您的语言技能转化为就业资本。提供英语、法语、西班牙语、阿拉伯语和中文普通话课程。"
+                               data-es="Convierta sus habilidades lingüísticas en activos de empleabilidad. Disponible en inglés, francés, español, árabe y chino mandarín.">
+                               Convert your language skills into employability assets. Available in English, French, Spanish, Arabic, and Chinese Mandarin.
+                            </p>
+                        </div>
+                        <div class="program-details">
+                            <div class="detail-row">
+                                <span class="detail-label" data-en="Format" data-fr="Format" data-zh="形式" data-es="Formato">Format</span>
+                                <span class="detail-value" data-en="On-campus/Virtual" data-fr="Sur campus/Virtuel" data-zh="校园/虚拟" data-es="En campus/Virtual">On-campus/Virtual</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label" data-en="Languages" data-fr="Langues" data-zh="语言" data-es="Idiomas">Languages</span>
+                                <span class="detail-value" data-en="English, French, Spanish, Arabic, Chinese" data-fr="Anglais, Français, Espagnol, Arabe, Chinois" data-zh="英语、法语、西班牙语、阿拉伯语、中文" data-es="Inglés, Francés, Español, Árabe, Chino">English, French, Spanish, Arabic, Chinese</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="program-footer">
+                        <div class="program-actions">
+                            <a href="program-details.html?program=languages-diploma" class="btn-primary" data-en="Learn More" data-fr="En Savoir Plus" data-zh="了解更多" data-es="Saber Más">Learn More</a>
+                            <a href="contact.html#apply-form" class="btn-secondary" data-en="Apply Now" data-fr="Postuler" data-zh="立即申请" data-es="Aplicar Ahora">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programme 6 - PGCE -->
+                <div class="program-card" data-filter="education long" data-school="education">
+                    <div class="program-header">
+                        <h3 data-en="Postgraduate Certificate in Education (PGCE)" data-fr="Certificat d'Études Supérieures en Éducation (PGCE)" data-zh="教育学研究生证书（PGCE）" data-es="Certificado de Posgrado en Educación (PGCE)">Postgraduate Certificate in Education (PGCE)</h3>
+                    </div>
+                    <div class="program-body">
+                        <div class="program-meta">
+                            <span class="program-duration"><i class="far fa-clock"></i> <span data-en="1 Year" data-fr="1 An" data-zh="1年" data-es="1 Año">1 Year</span></span>
+                            <span class="program-type"><i class="fas fa-graduation-cap"></i> <span data-en="Certificate" data-fr="Certificat" data-zh="证书" data-es="Certificado">Certificate</span></span>
+                        </div>
+                        <div class="program-description">
+                            <p data-en="Prepares candidates to teach in various educational settings: secondary, postsecondary and industry with specialized pathways."
+                               data-fr="Prépare les candidats à enseigner dans divers contextes éducatifs : secondaire, postsecondaire et industrie avec des parcours spécialisés."
+                               data-zh="培养候选人在各种教育环境中教学：中学、高等教育和行业，具有专业路径。"
+                               data-es="Prepara a los candidatos para enseñar en diversos entornos educativos: secundaria, postsecundaria e industria con vías especializadas.">
+                               Prepares candidates to teach in various educational settings: secondary, postsecondary and industry with specialized pathways.
+                            </p>
+                        </div>
+                        <div class="program-details">
+                            <div class="detail-row">
+                                <span class="detail-label" data-en="Format" data-fr="Format" data-zh="形式" data-es="Formato">Format</span>
+                                <span class="detail-value" data-en="On-campus/Virtual" data-fr="Sur campus/Virtuel" data-zh="校园/虚拟" data-es="En campus/Virtual">On-campus/Virtual</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label" data-en="Specializations" data-fr="Spécialisations" data-zh="专业方向" data-es="Especializaciones">Specializations</span>
+                                <span class="detail-value" data-en="Multiple Pathways" data-fr="Multiples Parcours" data-zh="多种路径" data-es="Múltiples Vías">Multiple Pathways</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="program-footer">
+                        <div class="program-actions">
+                            <a href="program-details.html?program=pgce" class="btn-primary" data-en="Learn More" data-fr="En Savoir Plus" data-zh="了解更多" data-es="Saber Más">Learn More</a>
+                            <a href="contact.html#apply-form" class="btn-secondary" data-en="Apply Now" data-fr="Postuler" data-zh="立即申请" data-es="Aplicar Ahora">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business School -->
+    <section class="programs-section">
+        <div class="container">
+            <div class="section-title" id="business">
+                <h2 data-en="City Business School" data-fr="École de Commerce City" data-zh="城市商学院" data-es="Escuela de Negocios City">City Business School</h2>
+                <p class="section-subtitle" data-en="Developing business leaders for tomorrow's challenges" data-fr="Former des leaders d'entreprise pour les défis de demain" data-zh="为明天的挑战培养商业领袖" data-es="Desarrollando líderes empresariales para los desafíos del mañana">Developing business leaders for tomorrow's challenges</p>
+            </div>
+
+            <div class="programs-grid">
+                <!-- Programme 7 - Executive Diploma in Management -->
+                <div class="program-card" data-filter="business long" data-school="business">
+                    <div class="program-header">
+                        <h3 data-en="Executive Diploma in Management (EDM)" data-fr="Diplôme Exécutif en Management (EDM)" data-zh="管理行政文凭（EDM）" data-es="Diploma Ejecutivo en Gestión (EDM)">Executive Diploma in Management (EDM)</h3>
+                    </div>
+                    <div class="program-body">
+                        <div class="program-meta">
+                            <span class="program-duration"><i class="far fa-clock"></i> <span data-en="1 Year" data-fr="1 An" data-zh="1年" data-es="1 Año">1 Year</span></span>
+                            <span class="program-type"><i class="fas fa-graduation-cap"></i> <span data-en="Diploma" data-fr="Diplôme" data-zh="文凭" data-es="Diploma">Diploma</span></span>
+                        </div>
+                        <div class="program-description">
+                            <p data-en="Develop executive expertise in modern managerial practice with specializations in Marketing, HR, Logistics, or Supply Chain Management."
+                               data-fr="Développez une expertise exécutive dans la pratique managériale moderne avec des spécialisations en Marketing, RH, Logistique ou Gestion de la Chaîne d'Approvisionnement."
+                               data-zh="在现代管理实践中培养行政专业知识，专攻市场营销、人力资源、物流或供应链管理。"
+                               data-es="Desarrolle experiencia ejecutiva en la práctica gerencial moderna con especializaciones en Marketing, RRHH, Logística o Gestión de la Cadena de Suministro.">
+                               Develop executive expertise in modern managerial practice with specializations in Marketing, HR, Logistics, or Supply Chain Management.
+                            </p>
+                        </div>
+                        <div class="program-details">
+                            <div class="detail-row">
+                                <span class="detail-label" data-en="Format" data-fr="Format" data-zh="形式" data-es="Formato">Format</span>
+                                <span class="detail-value" data-en="On-campus/Virtual" data-fr="Sur campus/Virtuel" data-zh="校园/虚拟" data-es="En campus/Virtual">On-campus/Virtual</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label" data-en="Specializations" data-fr="Spécialisations" data-zh="专业方向" data-es="Especializaciones">Specializations</span>
+                                <span class="detail-value" data-en="Marketing, HR, Logistics, Supply Chain" data-fr="Marketing, RH, Logistique, Chaîne d'Approvisionnement" data-zh="市场营销、人力资源、物流、供应链" data-es="Marketing, RRHH, Logística, Cadena de Suministro">Marketing, HR, Logistics, Supply Chain</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="program-footer">
+                        <div class="program-actions">
+                            <a href="program-details.html?program=executive-management" class="btn-primary" data-en="Learn More" data-fr="En Savoir Plus" data-zh="了解更多" data-es="Saber Más">Learn More</a>
+                            <a href="contact.html#apply-form" class="btn-secondary" data-en="Apply Now" data-fr="Postuler" data-zh="立即申请" data-es="Aplicar Ahora">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programme 8 - HLD in International Management -->
+                <div class="program-card" data-filter="business long" data-school="business">
+                    <div class="program-header">
+                        <h3 data-en="Higher Learning Diploma in International Management" data-fr="Diplôme d'Études Supérieures en Management International" data-zh="国际管理高等教育文凭" data-es="Diploma de Educación Superior en Gestión Internacional">Higher Learning Diploma in International Management</h3>
+                    </div>
+                    <div class="program-body">
+                        <div class="program-meta">
+                            <span class="program-duration"><i class="far fa-clock"></i> <span data-en="1 Year" data-fr="1 An" data-zh="1年" data-es="1 Año">1 Year</span></span>
+                            <span class="program-type"><i class="fas fa-graduation-cap"></i> <span data-en="Advanced Diploma" data-fr="Diplôme Avancé" data-zh="高级文凭" data-es="Diploma Avanzado">Advanced Diploma</span></span>
+                        </div>
+                        <div class="program-description">
+                            <p data-en="For applicants with managerial experience, focusing on global business management with significant research component."
+                               data-fr="Pour les candidats ayant une expérience managériale, se concentrant sur la gestion des affaires internationales avec une composante de recherche significative."
+                               data-zh="面向具有管理经验的申请者，专注于全球商业管理，具有重要的研究组成部分。"
+                               data-es="Para solicitantes con experiencia gerencial, enfocándose en la gestión empresarial global con un componente de investigación significativo.">
+                               For applicants with managerial experience, focusing on global business management with significant research component.
+                            </p>
+                        </div>
+                        <div class="program-details">
+                            <div class="detail-row">
+                                <span class="detail-label" data-en="Format" data-fr="Format" data-zh="形式" data-es="Formato">Format</span>
+                                <span class="detail-value" data-en="On-campus/Virtual" data-fr="Sur campus/Virtuel" data-zh="校园/虚拟" data-es="En campus/Virtual">On-campus/Virtual</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label" data-en="Focus" data-fr="Focus" data-zh="重点" data-es="Enfoque">Focus</span>
+                                <span class="detail-value" data-en="Global Business Management" data-fr="Gestion des Affaires Internationales" data-zh="全球商业管理" data-es="Gestión Empresarial Global">Global Business Management</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="program-footer">
+                        <div class="program-actions">
+                            <a href="program-details.html?program=intl-management" class="btn-primary" data-en="Learn More" data-fr="En Savoir Plus" data-zh="了解更多" data-es="Saber Más">Learn More</a>
+                            <a href="contact.html#apply-form" class="btn-secondary" data-en="Apply Now" data-fr="Postuler" data-zh="立即申请" data-es="Aplicar Ahora">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="programs-cta">
+        <div class="container">
+            <div class="cta-content text-center">
+                <h2 data-en="Ready to Start Your Journey?" data-fr="Prêt à Commencer Votre Parcours ?" data-zh="准备开始您的旅程了吗？" data-es="¿Listo para Comenzar su Viaje?">Ready to Start Your Journey?</h2>
+                <div class="cta-description mb-30">
+                    <p data-en="Contact our admissions team to learn more about our programmes and find the perfect fit for your academic and career goals."
+                       data-fr="Contactez notre équipe des admissions pour en savoir plus sur nos programmes et trouver celui qui correspond parfaitement à vos objectifs académiques et professionnels."
+                       data-zh="联系我们的招生团队，了解更多关于我们的课程信息，找到最适合您学术和职业目标的课程。"
+                       data-es="Contacte a nuestro equipo de admisiones para obtener más información sobre nuestros programas y encontrar el adecuado para sus objetivos académicos y profesionales.">
+                       Contact our admissions team to learn more about our programmes and find the perfect fit for your academic and career goals.
+                    </p>
+                </div>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn-primary" data-en="Contact Admissions" data-fr="Contacter les Admissions" data-zh="联系招生处" data-es="Contactar Admisiones">Contact Admissions</a>
+                    <a href="contact.html" class="btn-secondary" data-en="Request Information" data-fr="Demander des Renseignements" data-zh="请求信息" data-es="Solicitar Información">Request Information</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3 data-en="City Institute of Higher Learning" data-fr="Institut Supérieur de la Ville" data-zh="城市高等学习学院" data-es="Instituto Superior de la Ciudad">City Institute of Higher Learning</h3>
+                    <p class="footer-description" data-en="Advanced research-focused education institute in New Brunswick, Canada."
+                       data-fr="Institut d'éducation axé sur la recherche avancée au Nouveau-Brunswick, Canada."
+                       data-zh="加拿大新不伦瑞克省的高级研究型教育机构。"
+                       data-es="Instituto de educación avanzado centrado en la investigación en New Brunswick, Canadá.">
+                       Advanced research-focused education institute in New Brunswick, Canada.
+                    </p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 data-en="Programmes" data-fr="Programmes" data-zh="课程" data-es="Programas">Programmes</h3>
+                    <ul class="footer-links">
+                        <li><a href="programmes.html#social-sciences" data-en="Social Sciences" data-fr="Sciences Sociales" data-zh="社会科学" data-es="Ciencias Sociales">Social Sciences</a></li>
+                        <li><a href="programmes.html#education" data-en="Education" data-fr="Éducation" data-zh="教育" data-es="Educación">Education</a></li>
+                        <li><a href="programmes.html#business" data-en="Business School" data-fr="École de Commerce" data-zh="商学院" data-es="Escuela de Negocios">Business School</a></li>
+                        <li><a href="programmes.html" data-en="All Programmes" data-fr="Tous les Programmes" data-zh="所有课程" data-es="Todos los Programas">All Programmes</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 data-en="Quick Links" data-fr="Liens Rapides" data-zh="快速链接" data-es="Enlaces Rápidos">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-en="Home" data-fr="Accueil" data-zh="首页" data-es="Inicio">Home</a></li>
+                        <li><a href="about.html" data-en="About" data-fr="À propos" data-zh="关于我们" data-es="Acerca de">About</a></li>
+                        <li><a href="research.html" data-en="Research" data-fr="Recherche" data-zh="研究" data-es="Investigación">Research</a></li>
+                        <li><a href="contact.html" data-en="Contact" data-fr="Contact" data-zh="联系我们" data-es="Contacto">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 data-en="Contact" data-fr="Contact" data-zh="联系我们" data-es="Contacto">Contact</h3>
+                    <ul class="footer-links">
+                        <li><a href="tel:+15063882833"><i class="fas fa-phone"></i> +1 506 388 2833</a></li>
+                        <li><a href="mailto:admin@city-ihl.ca"><i class="fas fa-envelope"></i> admin@city-ihl.ca</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-en="Moncton, New Brunswick" data-fr="Moncton, Nouveau-Brunswick" data-zh="蒙克顿，新不伦瑞克省" data-es="Moncton, New Brunswick">Moncton, New Brunswick</span></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 City Institute of Higher Learning. <span data-en="All rights reserved." data-fr="Tous droits réservés." data-zh="版权所有。" data-es="Todos los derechos reservados.">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
